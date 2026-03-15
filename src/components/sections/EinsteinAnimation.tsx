@@ -1,85 +1,53 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 
 export default function EinsteinAnimation() {
-  const [visible, setVisible] = useState(true);
+  const [windowSize, setWindowSize] = useState({ w: 0, h: 0 });
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    const timer = setTimeout(() => {
-      setVisible(false);
-    }, 60000); // 1 minute
-    return () => clearTimeout(timer);
+    setMounted(true);
+    const update = () => setWindowSize({ w: window.innerWidth, h: window.innerHeight });
+    update();
+    window.addEventListener("resize", update);
+    return () => window.removeEventListener("resize", update);
   }, []);
 
-  if (!visible) return null;
+  if (!mounted || windowSize.w === 0) return null;
+
+  const size = 60; // image size in px
+  const half = size / 2;
+
+  // Exact screen edges (flush to borders)
+  const topLeft =     { x: 0,                      y: 0 };
+  const topRight =    { x: windowSize.w - size,     y: 0 };
+  const bottomRight = { x: windowSize.w - size,     y: windowSize.h - size };
+  const bottomLeft =  { x: 0,                      y: windowSize.h - size };
 
   return (
-    <AnimatePresence>
-      {visible && (
-        <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0, transition: { duration: 1 } }}
-          className="fixed bottom-6 z-50 pointer-events-none"
-          style={{ left: 0, right: 0 }}
-        >
-          {/* Einstein on a plane flying across screen */}
-          <motion.div
-            initial={{ x: "-150px" }}
-            animate={{ x: "calc(100vw + 150px)" }}
-            transition={{
-              duration: 8,
-              repeat: Infinity,
-              repeatType: "loop",
-              ease: "linear",
-            }}
-            className="relative"
-          >
-            {/* Plane + Einstein combo */}
-            <div className="relative inline-flex items-end">
-              {/* Trail/contrail */}
-              <motion.div
-                className="absolute -left-32 top-1/2 -translate-y-1/2 w-32 h-1 bg-gradient-to-l from-white/40 to-transparent rounded-full"
-              />
-
-              {/* Paper plane body */}
-              <svg width="80" height="50" viewBox="0 0 80 50" className="drop-shadow-[0_0_15px_rgba(128,0,32,0.6)]">
-                {/* Plane body */}
-                <polygon points="0,25 70,10 70,18" fill="#800020" opacity="0.9" />
-                <polygon points="0,25 70,32 70,40" fill="#0081C0" opacity="0.9" />
-                {/* Wing */}
-                <polygon points="40,10 55,0 55,10" fill="#800020" opacity="0.7" />
-                <polygon points="40,40 55,50 55,40" fill="#0081C0" opacity="0.7" />
-                {/* Window */}
-                <circle cx="55" cy="22" r="5" fill="#FFB547" opacity="0.9" />
-              </svg>
-
-              {/* Einstein character riding on top */}
-              <div className="absolute -top-10 left-8 text-4xl" style={{ transform: "rotate(-10deg)" }}>
-                🧑‍🔬
-              </div>
-
-              {/* Salesforce cloud trail */}
-              <motion.span
-                animate={{ opacity: [0.8, 0.3, 0.8], scale: [1, 1.2, 1] }}
-                transition={{ duration: 2, repeat: Infinity }}
-                className="absolute -left-12 -top-2 text-xl text-salesforce/40"
-              >
-                ☁
-              </motion.span>
-              <motion.span
-                animate={{ opacity: [0.5, 0.8, 0.5], scale: [1, 0.8, 1] }}
-                transition={{ duration: 1.5, repeat: Infinity, delay: 0.3 }}
-                className="absolute -left-20 top-1 text-sm text-salesforce/30"
-              >
-                ☁
-              </motion.span>
-            </div>
-          </motion.div>
-        </motion.div>
-      )}
-    </AnimatePresence>
+    <div className="fixed inset-0 pointer-events-none z-[9999] overflow-hidden" aria-hidden="true">
+      <motion.div
+        animate={{
+          x: [topLeft.x, topRight.x, bottomRight.x, bottomLeft.x, topLeft.x],
+          y: [topLeft.y, topRight.y, bottomRight.y, bottomLeft.y, topLeft.y],
+        }}
+        transition={{
+          duration: 16,
+          repeat: Infinity,
+          ease: "linear",
+          times: [0, 0.25, 0.5, 0.75, 1],
+        }}
+        className="absolute top-0 left-0"
+      >
+        <img
+          src="/einstein-character.png"
+          alt=""
+          className="w-[60px] h-[60px] object-contain drop-shadow-[0_0_12px_rgba(233,30,140,0.5)]"
+          draggable={false}
+        />
+      </motion.div>
+    </div>
   );
 }

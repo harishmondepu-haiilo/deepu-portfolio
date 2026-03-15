@@ -59,10 +59,10 @@ export default function Navbar() {
               whileHover={{ x: "100%" }}
               transition={{ duration: 0.5, ease: "easeInOut" }}
             />
-            HM
+            BR
           </div>
           <span className="font-heading font-semibold text-lg hidden sm:block">
-            Harish <span className="text-salesforce">Mondepu</span>
+            Bindu <span className="text-salesforce">Raavi</span>
           </span>
         </a>
 

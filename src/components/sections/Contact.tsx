@@ -137,7 +137,7 @@ export default function Contact() {
 
               <div className="space-y-6 mb-12">
                  <a href={`mailto:${PERSONAL.email}`} className="flex items-center gap-4 group">
-                   <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-salesforce group-hover:bg-salesforce group-hover:text-white transition-all transform group-hover:-translate-y-1 shadow-[0_0_15px_rgba(128,0,32,0)] group-hover:shadow-[0_0_15px_rgba(128,0,32,0.3)]">
+                   <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-salesforce group-hover:bg-salesforce group-hover:text-white transition-all transform group-hover:-translate-y-1 shadow-[0_0_15px_rgba(233,30,140,0)] group-hover:shadow-[0_0_15px_rgba(233,30,140,0.3)]">
                      <Mail size={20} />
                    </div>
                    <div>
@@ -156,15 +156,15 @@ export default function Contact() {
                    </div>
                  </div>
 
-                 <a href="https://wa.me/919591011997?text=Hi%20Harish%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noreferrer" className="flex items-center gap-4 group">
+                 <a href="https://wa.me/358442369479?text=Hi%20Bindu%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noreferrer" className="flex items-center gap-4 group">
                    <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-[#25D366] group-hover:bg-[#25D366] group-hover:text-white transition-all transform group-hover:-translate-y-1 shadow-[0_0_15px_rgba(37,211,102,0)] group-hover:shadow-[0_0_15px_rgba(37,211,102,0.3)]">
                      <MessageCircle size={20} />
                    </div>
                    <div>
-                     <span className="block text-xs text-gray-400 uppercase font-semibold">WhatsApp</span>
-                     <span className="text-white font-medium">+91 95910 11997</span>
+                     <span className="block text-xs text-gray-400 uppercase font-semibold">Phone</span>
+                     <span className="text-white font-medium">+358 44 236 9479</span>
                      <span className="text-gray-400 mx-1">|</span>
-                     <span className="text-white font-medium">+358 50 430 4276</span>
+                     <span className="text-white font-medium">+91 702 237 4049</span>
                    </div>
                  </a>
               </div>
@@ -176,7 +176,7 @@ export default function Contact() {
                  <a href={PERSONAL.github} target="_blank" rel="noreferrer" className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:border-white transition-colors">
                     <Github size={20} />
                  </a>
-                 <a href="https://wa.me/919591011997?text=Hi%20Harish%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noreferrer" className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-[#25D366] hover:border-[#25D366] transition-colors">
+                 <a href="https://wa.me/358442369479?text=Hi%20Bindu%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noreferrer" className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-gray-300 hover:text-[#25D366] hover:border-[#25D366] transition-colors">
                     <MessageCircle size={20} />
                  </a>
               </div>
@@ -209,7 +209,7 @@ export default function Contact() {
                 <button
                   disabled={formState === "loading"}
                   type="submit"
-                  className="w-full py-4 rounded-xl bg-salesforce text-white font-bold flex items-center justify-center gap-2 hover:bg-[#5c0017] transition-colors disabled:opacity-70 group"
+                  className="w-full py-4 rounded-xl bg-salesforce text-white font-bold flex items-center justify-center gap-2 hover:bg-[#c4177a] transition-colors disabled:opacity-70 group"
                 >
                   {formState === "loading" ? (
                     <Loader2 className="animate-spin" size={20} />

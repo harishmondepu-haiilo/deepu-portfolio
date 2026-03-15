@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import FlyingAnimations from "@/components/animations/FlyingAnimations";
+import EinsteinAnimation from "@/components/sections/EinsteinAnimation";
 
 export const metadata: Metadata = {
-  title: "Harish Mondepu | Salesforce Engineer",
-  description: "Portfolio of Harish Mondepu, a Salesforce Engineer with 9+ years of experience specializing in CPQ, Service Cloud, LWC, MuleSoft integrations, and CRM Analytics.",
+  title: "Bindu Raavi | Salesforce Technical Lead",
+  description: "Portfolio of Bindu Raavi, a Salesforce Technical Lead with 14 years of experience specializing in Salesforce Administration, Development, CPQ, Marketing Cloud, and Enterprise Integrations.",
 };
 
 export default function RootLayout({
@@ -20,7 +20,7 @@ export default function RootLayout({
       <body
         className={`antialiased min-h-screen bg-background text-foreground overflow-x-hidden selection:bg-salesforce/30`}
       >
-        <FlyingAnimations />
+        <EinsteinAnimation />
         {children}
       </body>
     </html>

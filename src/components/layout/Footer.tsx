@@ -15,15 +15,15 @@ export default function Footer() {
         <div className="md:col-span-2">
           <Link href="/" className="inline-flex items-center gap-2 mb-4">
              <div className="w-8 h-8 rounded-full bg-salesforce text-white flex items-center justify-center font-heading font-bold text-sm">
-                HM
+                BR
              </div>
-             <span className="font-heading font-semibold text-xl text-white">Harish <span className="text-salesforce">Mondepu</span></span>
+             <span className="font-heading font-semibold text-xl text-white">Bindu <span className="text-salesforce">Raavi</span></span>
           </Link>
           <p className="text-gray-400 text-sm max-w-sm mb-6 leading-relaxed">
             Elevating enterprise architecture. Building scalable, maintainable, and high-performance solutions on the Salesforce platform.
           </p>
-          <a href="mailto:harimba963@gmail.com" className="text-white font-medium hover:text-salesforce transition-colors">
-            harimba963@gmail.com
+          <a href="mailto:rdeepika.1211@gmail.com" className="text-white font-medium hover:text-salesforce transition-colors">
+            rdeepika.1211@gmail.com
           </a>
         </div>
 
@@ -40,10 +40,10 @@ export default function Footer() {
         <div>
            <h4 className="text-white font-bold mb-4 uppercase text-xs tracking-wider">Connect</h4>
            <ul className="space-y-3 text-sm text-gray-400">
-             <li><a href="https://linkedin.com/in/harishmondepu" target="_blank" rel="noreferrer" className="hover:text-[#0077b5] transition-colors">LinkedIn</a></li>
-             <li><a href="https://trailhead.salesforce.com/en/me/harishmondepu" target="_blank" rel="noreferrer" className="hover:text-salesforce transition-colors">Trailhead</a></li>
-             <li><a href="https://github.com/harishmondepu" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">GitHub</a></li>
-             <li><a href="https://wa.me/919591011997?text=Hi%20Harish%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noreferrer" className="hover:text-[#25D366] transition-colors">WhatsApp</a></li>
+             <li><a href="https://linkedin.com/in/bindu-raavi" target="_blank" rel="noreferrer" className="hover:text-[#0077b5] transition-colors">LinkedIn</a></li>
+             <li><a href="https://trailhead.salesforce.com/en/me/binduraavi" target="_blank" rel="noreferrer" className="hover:text-salesforce transition-colors">Trailhead</a></li>
+             <li><a href="https://github.com/binduraavi" target="_blank" rel="noreferrer" className="hover:text-white transition-colors">GitHub</a></li>
+             <li><a href="https://wa.me/358442369479?text=Hi%20Bindu%2C%20I%20found%20your%20portfolio%20and%20would%20like%20to%20connect!" target="_blank" rel="noreferrer" className="hover:text-[#25D366] transition-colors">WhatsApp</a></li>
              <li><Link href="/admin" className="hover:text-gold transition-colors">Admin Login</Link></li>
            </ul>
         </div>
@@ -51,7 +51,7 @@ export default function Footer() {
 
       <div className="max-w-7xl mx-auto px-6 pt-8 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-4 relative z-10">
         <p className="text-xs text-gray-500">
-          © {new Date().getFullYear()} Harish Mondepu. All rights reserved. <br className="md:hidden" />
+          © {new Date().getFullYear()} Bindu Raavi. All rights reserved. <br className="md:hidden" />
           <span className="md:inline hidden"> | </span>Built with Next.js & Tailwind.
         </p>
         

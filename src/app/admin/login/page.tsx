@@ -62,7 +62,7 @@ export default function LoginPage() {
               type="email"
               required
               className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-salesforce transition-colors placeholder:text-gray-600"
-              placeholder="admin@harish.dev"
+              placeholder="admin@bindu.dev"
             />
           </div>
           <div>

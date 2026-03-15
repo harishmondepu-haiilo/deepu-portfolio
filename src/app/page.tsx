@@ -6,10 +6,9 @@ import Education from "@/components/sections/Education";
 import Experience from "@/components/sections/Experience";
 import Certifications from "@/components/sections/Certifications";
 import Projects from "@/components/sections/Projects";
-import Testimonials from "@/components/sections/Testimonials";
+import Awards from "@/components/sections/Awards";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/layout/Footer";
-import VisitorCounter from "@/components/sections/VisitorCounter";
 
 export default function Home() {
   return (
@@ -23,11 +22,10 @@ export default function Home() {
         <Experience />
         <Certifications />
         <Projects />
-        <Testimonials />
+        <Awards />
         <Contact />
       </main>
       <Footer />
-      <VisitorCounter />
     </>
   );
 }
